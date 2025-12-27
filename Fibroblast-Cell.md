@@ -1,0 +1,1 @@
+- A **star shaped** [[cell]] that releases [[protein]]s into the [[ECM]]
