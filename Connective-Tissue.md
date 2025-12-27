@@ -9,3 +9,7 @@
   - Soft and Firm: (example: Tendons)
 
   - Hard and Crystal (Example: Bone)
+
+- [[Fibroblast Cell]]s release [[protein]]s into the [[ECM]]
+
+  - This creates [[fiber]]s
