@@ -7,3 +7,5 @@
    - Protection
 
    - [[secretion]], [[absorption]]
+
+- 3 Layers: [[Apical Surface]], [[Basal Surface]], [[Basal Lamina]]
