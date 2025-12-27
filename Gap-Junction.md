@@ -1,0 +1,1 @@
+- Has open channels between cells that allow for things to be exchanged
