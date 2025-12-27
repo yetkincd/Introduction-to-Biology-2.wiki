@@ -12,4 +12,4 @@
 
 - 3 Layers: [[Apical Surface]], [[Basal Surface]], [[Basal Lamina]]
 
-- sometimes the Apical surface can have [[cilia]] and [[microvilli]] on it.
+- sometimes the [[Apical Surface]] can have [[cilia]] and [[microvilli]] on it.
