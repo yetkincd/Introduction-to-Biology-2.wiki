@@ -8,4 +8,4 @@
 
   - Soft and Firm: (example: Tendons)
 
-  - Hard and Crystal (Example: Bones)
+  - Hard and Crystal (Example: Bone)
