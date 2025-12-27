@@ -11,3 +11,5 @@
    - [[secretion]], [[absorption]]
 
 - 3 Layers: [[Apical Surface]], [[Basal Surface]], [[Basal Lamina]]
+
+- sometimes the Apical surface can have [[cilia]] and [[microvilli]] on it.
