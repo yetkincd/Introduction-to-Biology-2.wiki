@@ -2,6 +2,8 @@
 
 - Covers things
 
+- decides what things can or can not pass through it
+
 - Main purposes include
 
    - Protection
