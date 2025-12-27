@@ -2,6 +2,6 @@
 
 - [[Connective Tissue]]
 
-- [[Muscular Tissue]]
+- [[Muscle Tissue]]
 
 - [[Nervous Tissue]]
