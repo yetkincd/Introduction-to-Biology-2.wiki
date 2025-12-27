@@ -1,4 +1,4 @@
-- A system that's mainly made of [[gland]]s which release [[Hormone]]s 
+- A system that's mainly made of [[glands]] which release [[Hormone]]s 
 
 Main Structures include:
 
