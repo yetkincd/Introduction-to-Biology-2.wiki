@@ -4,7 +4,7 @@
 
 - Collagen has great [[tensile strength]] 
 
-**--> great tensile strength: (strong elasticity/able to stretch and be made into different shapes). **
+**--> great tensile strength: (strong elasticity/able to stretch and be made into different shapes). ** <--
 
   - This makes the fibers strong
 
