@@ -6,4 +6,4 @@ Main Structures:
 
 Main Jobs:
 
-  - Reproduction (make babies))
+  - Reproduction (make babies)
