@@ -1,7 +1,8 @@
 Main Structures: [[Kidney]]s, [[Bladder]], [[Ureter]], [[Urethra]]
 
 Main jobs: 
-  -Get rid of things the body doesn't want or are bad for example:
+
+  - Get rid of things the body doesn't want or are bad for example:
 
     - Water
 
