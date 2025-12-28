@@ -2,7 +2,9 @@
 
 - Made of the [[glycoprotein]] known as [[collagen]]
 
-- Collagen has great [[tensile strength]] (strong). 
+- Collagen has great [[tensile strength]] 
+
+**--> great tensile strength: (strong elasticity/able to stretch and be made into different shapes). **
 
   - This makes the fibers strong
 
