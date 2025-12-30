@@ -4,4 +4,4 @@
 
 - These changes can control, speed up or prevent a lot of things for example:
 
-  - [[digestion]], [[osmotic balance]], [[metabolism]], [[cell division]], [[reproduction]], and [[development]]
+  - [[digestion]], [[osmotic balance]], [[metabolism]], [[cell division]], [[reproduction]], and [[development]].
