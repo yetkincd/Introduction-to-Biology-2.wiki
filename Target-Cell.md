@@ -1,0 +1,1 @@
+A target Cell is a Cell that has the [[receptor protein]] that responds to a hormone.
