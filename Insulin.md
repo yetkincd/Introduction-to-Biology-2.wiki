@@ -1,0 +1,1 @@
+- A [[peptide hormone]] that is release with [[Classical Endocrine Signaling]]
