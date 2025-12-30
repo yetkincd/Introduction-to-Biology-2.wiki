@@ -1,0 +1,1 @@
+- A [[Peptide Hormone]] that is released with [[Neuroendocrine Signaling]]
