@@ -5,3 +5,18 @@
 - These changes can control, speed up or prevent a lot of things for example:
 
   - [[digestion]], [[osmotic balance]], [[metabolism]], [[cell division]], [[reproduction]], and [[development]].
+
+## Hormone Removal From Body
+
+This is achieved by [[enzymatic breakdown]].
+
+- [[Enzymatic breakdown]] mostly takes place in the [[liver]] or [[kidney]]s.
+
+- But it can also take place in the [[Target Cell]].
+
+- [[Enzymatic Breakdown]] can take minutes to days.
+
+  - How long it takes depends on the [[Hormone]].
+
+- Things that are broken down are kicked in urine and feces.
+
