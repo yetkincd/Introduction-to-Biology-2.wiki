@@ -1,7 +1,7 @@
 <img width="689" height="391" alt="image" src="https://github.com/user-attachments/assets/e848f949-1058-4a65-a183-e4eb3800b39e" />
 
 
-Steps:
+## Steps:
 
 - [[Endocrine Gland]]s secrete/release [[Hormone]]s.
 
@@ -14,3 +14,9 @@ Steps:
 - Not all cells respond to a hormone.
 
 - **Only** [[Target Cell]]s respond.
+
+## Result of Steps
+
+- These responses change how cells behave.
+
+- When [[Cell]]s change how they behave [[Tissue]]s, [[Organ]]s, [[Organ System]]s, and therefore [[Organism]]s change how they behave.
