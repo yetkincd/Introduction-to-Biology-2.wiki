@@ -1,0 +1,1 @@
+- involved in [[Classical Endocrine Signaling]] and [[Neuroendocrine Signaling]]
