@@ -13,10 +13,4 @@
 
 - Not all cells respond to a hormone.
 
-- **Only** [[Target Cell]]s respond.
-
-## Result of Steps
-
-- These responses change how cells behave.
-
-- When [[Cell]]s change how they behave [[Tissue]]s, [[Organ]]s, [[Organ System]]s, and therefore [[Organism]]s change how they behave.
+- **Only** [[Target Cell]]s respond
