@@ -1,3 +1,14 @@
+- Humans have more than 60 Hormones and local regulators that we know about.
+
+- Human hormones are similar or identical to hormones found in other animals.
+
+  - BUT there are some hormones humans don't have that other creatures do.
+
+- Hormones can be sorted into [[Molecular Classes]]
+
+
+## What are Hormones
+
 - Hormones change how cells behave.
 
 - When [[Cell]]s change how they behave [[Tissue]]s, [[Organ]]s, [[Organ System]]s, and therefore [[Organism]]s change how they behave.
