@@ -4,4 +4,4 @@
 
 - [[Target Cell]]s respond to the [[neurohormone]].
 
-- Important: [[Neurohormone]]s and [[Neurotransmitter]]s are different (see [[Neurohormone vs Neurotransmitter difference]]
+- Important: [[Neurohormone]]s and [[Neurotransmitter]]s are different (see [[Neurohormone vs Neurotransmitter difference]]) but they do the same thing.
