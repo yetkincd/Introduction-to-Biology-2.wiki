@@ -13,4 +13,4 @@
 
 - Not all cells respond to a hormone.
 
-- **Only** [[Target Cell]]s respond
+- **Only** [[Target Cell]]s respond to the [[Hormone]]
