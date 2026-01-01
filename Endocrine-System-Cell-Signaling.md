@@ -1,5 +1,15 @@
 [[Cell Signaling]] in the [[Endocrine System]]
 
+## Cell Signaling Steps
+
+- [[Cell]] releases [[hormone]]
+
+- [[Hormone]] travels to [[Target Cell]]
+
+- Receptor on [[Target Cell]] sees [[hormone]]
+
+- [[Target Cell]] does what the [[hormone]] tells it to do.
+
 ## Has 4 types:
 
 - [[Classical Endocrine Signaling]] (can affect far away cells)
