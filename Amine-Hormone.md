@@ -8,6 +8,6 @@
 
 Some example of amino hormones are: [[dopamine]], [[epinephrine]], [[norepinephrine]]
 
-Two [[hydrpophobic]] amine hormones: [[Thyroxine]], [[triiodothyronine]]
+Two [[hydrophobic]] amine hormones: [[Thyroxine]], [[triiodothyronine]]
 
   - Both [[Thyroxine]] and [[triiodothyronine]] are released by the [[thyroid gland]]
