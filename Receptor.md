@@ -9,7 +9,7 @@
 
 - Work using [[Signal Transduction Pathway]]s
 
-- Two examples include: [[tyrosine kinases]], [[G-protein-coupled receptor]]s
+- Two examples include: [[tyrosine kinase]]s, [[G-protein-coupled receptor]]s
 
 <img width="467" height="703" alt="image" src="https://github.com/user-attachments/assets/300c9592-8550-46e3-8e26-f8f14c5890cd" />
 
