@@ -1,0 +1,1 @@
+- Have a built in [[protein kinase]] on the [[cytoplasm]]ic side of the [[receptor]]
