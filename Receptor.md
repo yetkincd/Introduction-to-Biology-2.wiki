@@ -15,3 +15,4 @@
 
 
 ## Receptors inside the cell
+<img width="551" height="741" alt="image" src="https://github.com/user-attachments/assets/adf729ba-7433-43a7-afbf-b745fd5f28b4" />
