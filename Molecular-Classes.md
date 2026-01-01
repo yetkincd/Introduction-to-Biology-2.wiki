@@ -1,4 +1,4 @@
-Hormones and local regulators can be grouped into molecular classes
+[[Hormone]]s and local regulators can be grouped into molecular classes
 
 Most Hormones and local regulators are in 1 of 4 classes.
 
