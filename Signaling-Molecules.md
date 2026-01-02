@@ -1,0 +1,1 @@
+- Anything that is released from other cells
