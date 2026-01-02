@@ -19,3 +19,7 @@
   - This causes the cell to change how it behaves
 
   - Cells use [[Signaling Pathway]]s to send the message to the rest of the cell
+
+Note: [[Signaling Molecule]]s only work on [[Target Cell]]s
+
+        - This is because only [[Target Cell]]s have the right [[receptor]]s.
