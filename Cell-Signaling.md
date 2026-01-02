@@ -28,7 +28,21 @@ Note: [[Signaling Molecule]]s only work on [[Target Cell]]s
 
 ### 1. Reception
 
-- [[Signaling Molecule]] attaches to the [[Receptor Protein]]
+- The [[Signaling Molecule]]s get released from other cells
+
+  - If its [[Hydrophilic]] it runs into [[Receptor Protein]]s that are outside the Target Cell
+
+  - If its [[Hydrophobic]] it 
+
+    - Crosses the plasma membrane
+
+    - Which makes it run into [[Receptor Protein]]s that are inside the Target Cell
+
+- [[Receptor Protein]]s have holes that are a certain shape
+
+- The [[Signaling Molecule]]s fit into the hole (If its the target cell)
+
+- This activates the [[Receptor Protein]]
 
 ### 2. Transduction
 
