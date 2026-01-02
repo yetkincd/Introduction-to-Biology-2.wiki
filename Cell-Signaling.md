@@ -26,8 +26,10 @@ Note: [[Signaling Molecule]]s only work on [[Target Cell]]s
 
 ## Cell Signaling has 3 steps
 
-1. Reception
+### 1. Reception
 
-2. Transduction
+- [[Signaling Molecule]] attaches to the [[Receptor Protein]]
 
-3. Response
+### 2. Transduction
+
+### 3. Response
