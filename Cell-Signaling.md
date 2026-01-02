@@ -17,3 +17,5 @@
   - This activates the [[Receptor Protein]]
 
   - This causes the cell to change how it behaves
+
+  - Cells use [[Signaling Pathway]]s to send the message to the rest of the cell
