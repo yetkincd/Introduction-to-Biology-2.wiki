@@ -7,3 +7,7 @@ How cells send messages to other cells
   - This is possible because they can adjust to their environment with cell signalling.
 
 - [[Receptor Protein]]s and [[Signaling Molecule]]s are used in Cell Signaling.
+
+  - The [[Signaling Molecule]]s get released from other cells
+
+  - The [[Receptor Protein]]s _receive_ the [[Signaling Molecule]]s
