@@ -1,0 +1,1 @@
+- See things in the environment (example: [[nutrient]]s).
