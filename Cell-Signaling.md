@@ -23,3 +23,11 @@
 Note: [[Signaling Molecule]]s only work on [[Target Cell]]s
 
         - This is because only [[Target Cell]]s have the right [[receptor]]s.
+
+## Cell Signaling has 3 steps
+
+1. Reception
+
+2. Transduction
+
+3. Response
