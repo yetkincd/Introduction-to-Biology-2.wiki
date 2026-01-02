@@ -5,3 +5,5 @@ How cells send messages to other cells
 - Cells signaling also makes it possible for cells to maintain homeostasis internally
 
   - This is possible because they can adjust to their environment with cell signalling.
+
+- [[Receptor Protein]]s and [[Signaling Molecule]]s are used in Cell Signaling.
