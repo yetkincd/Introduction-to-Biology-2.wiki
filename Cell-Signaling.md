@@ -46,4 +46,6 @@ Note: [[Signaling Molecule]]s only work on [[Target Cell]]s
 
 ### 2. Transduction
 
+see: [[Signal Transduction Pathway]]
+
 ### 3. Response
