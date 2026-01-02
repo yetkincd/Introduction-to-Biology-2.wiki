@@ -1,4 +1,4 @@
-How cells send messages to other cells
+- This is how cells send messages to other cells
 
 - Cell signaling makes it possible for cells to be able to tell what is going on in their environment
  
@@ -8,6 +8,12 @@ How cells send messages to other cells
 
 - [[Receptor Protein]]s and [[Signaling Molecule]]s are used in Cell Signaling.
 
+## How Cell Signaling works:
+
   - The [[Signaling Molecule]]s get released from other cells
 
   - The [[Receptor Protein]]s _receive_ the [[Signaling Molecule]]s
+
+  - This activates the [[Receptor Protein]]
+
+  - This causes the cell to change how it behaves
