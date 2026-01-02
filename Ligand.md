@@ -1,0 +1,1 @@
+This is what a [[signaling molecule]] that is attached to a [[receptor protein]] is called.
