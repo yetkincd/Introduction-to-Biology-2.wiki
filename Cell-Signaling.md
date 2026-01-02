@@ -24,6 +24,18 @@ Note: [[Signaling Molecule]]s only work on [[Target Cell]]s
 
         - This is because only [[Target Cell]]s have the right [[receptor]]s.
 
+#### Summary
+
+- [[Hormone]] attaches to receptor
+
+- This activates the receptor and creates a signal
+
+- The receptor sends the signal through the [[plasma membrane]]
+
+- The signal then gets turned into something that causes the cell to do something (The signal is [[Transduce]]d)
+
+- The cell then responds 
+
 ## Cell Signaling has 3 steps
 
 ### 1. Reception
