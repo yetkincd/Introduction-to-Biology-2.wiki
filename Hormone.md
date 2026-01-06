@@ -4,7 +4,7 @@
 
 - Hormones tell other parts of the body what to do
 
-- Hormones can tell [[gland]]s to release hormones
+- Hormones can tell [[glands]] to release hormones
 
 - Hormones can change how parts of the body work
 
