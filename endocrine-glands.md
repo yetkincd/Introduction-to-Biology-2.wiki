@@ -1,4 +1,4 @@
-- Are a type of [Gland]()
+- Are a type of [Gland](https://github.com/yetkincd/Introduction-to-Biology-2/wiki/Glands)
 
 - Don't have a tube
 
