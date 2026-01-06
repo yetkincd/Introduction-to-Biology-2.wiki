@@ -1,3 +1,5 @@
+- Are a type of [Gland]()
+
 - Don't have a tube
 
 - Release things into the body 
