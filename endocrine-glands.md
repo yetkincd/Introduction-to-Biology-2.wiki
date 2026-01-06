@@ -5,3 +5,5 @@
 - Release things into the body 
 
 - These things are -usually- picked up by the [[Circulatory System]].
+
+- For examples see: [[Major (Most Important) Endocrine Glands in the Human Body]]
