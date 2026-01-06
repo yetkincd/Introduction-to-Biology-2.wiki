@@ -2,6 +2,14 @@
 
 - Hormones are small things that get secreted/released by [[Endocrine Glands]]
 
+- Hormones tell other parts of the body what to do
+
+- Hormones can tell [[gland]]s to release hormones
+
+- Hormones can change how parts of the body work
+
+- Hormones can change how people feel
+
 # Details
 - Humans have more than 60 Hormones and local regulators that we know about.
 
