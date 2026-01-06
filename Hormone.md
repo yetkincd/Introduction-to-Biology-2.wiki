@@ -1,3 +1,8 @@
+# Summary
+
+- Hormones are small things that get secreted/released by [[Endocrine Glands]]
+
+# Details
 - Humans have more than 60 Hormones and local regulators that we know about.
 
 - Human hormones are similar or identical to hormones found in other animals.
