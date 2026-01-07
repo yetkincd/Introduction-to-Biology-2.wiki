@@ -1,0 +1,15 @@
+- Has [[Neuronal Endocrine Cell]]s inside it
+
+  - These cells are a [[gland]]
+
+- The Hypothalamus tells it what to do by using peptide neurohormones
+
+  - It uses the portal vein to sends these (PORTAL VEIN TBD)
+
+  - The neurohormones the hypothalamus sends are
+
+    - Releasing Hormones (RHs)
+
+    - Inhibiting Hormones (IHs)
+
+## 6 Most Important Hormones it releases/secretes
