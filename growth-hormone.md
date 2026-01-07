@@ -2,13 +2,13 @@
 
 - Type of [[Hormone]]: [[Peptide]]
 
-#### What it Targets: 
+### What it Targets: 
 
   - [[Bone]]
 
   - [[Soft Tissue]]
 
-#### Main Jobs/What it does:
+### Main Jobs/What it does:
 
 - **One of the most important things that controls body growth
 
@@ -46,7 +46,7 @@
 
   - This makes sure theres enough [[fatty acid]]s and [[glucose]] for the [[brain]]
 
-#### How it helps with growth:
+### How it helps with growth:
 
 - Attaches to [[target tissues]]
 
@@ -54,7 +54,7 @@
 
     - **This causes the liver cells to release [insulin-like growth factor (IGF)](https://github.com/yetkincd/Introduction-to-Biology-2/wiki/insulin%E2%80%90like-growth-factor-(IGF))
 
-#### Too Much or too little growth hormone
+### Too Much or too little growth hormone
 
 - If children don’t have enough [[Growth Hormone]] (GH):
 
