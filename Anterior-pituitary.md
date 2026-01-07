@@ -12,4 +12,4 @@
 
     - Inhibiting Hormones (IHs)
 
-## [[6 Most Important Hormones it releases/secretes]]
+## [[6 Most Important Hormones the anterior pituitary releases/secretes]]
