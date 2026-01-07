@@ -1,18 +1,18 @@
-Released by [[Anterior Pituitary]]
+- Released by [[Anterior Pituitary]]
 
-Type of Hormone: [[Peptide]]
+- Type of [[Hormone]]: [[Peptide]]
 
-What it Targets: 
+- What it Targets: 
 
--[[Bone]]
+  - [[Bone]]
 
--[[Soft Tissue]]
+  - [[Soft Tissue]]
 
-Main Jobs/What it does:
+- Main Jobs/What it does:
 
-**One of the most important things that controls body growth
+  - **One of the most important things that controls body growth
 
-**Helps control [[metabolism]]
+  - **Helps control [[metabolism]]
 
 Main Jobs:
 
