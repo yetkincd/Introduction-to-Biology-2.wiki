@@ -28,7 +28,7 @@
 
 The [[anterior pituitary]] has [[Gonadotropins]].
 
-Two Gonadotropins are: 
+Two [[Gonadotropins]] are: 
 
 -[[follicle-stimulating hormone (FSH)]] 
 
