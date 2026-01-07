@@ -14,22 +14,22 @@
 
 ## [[6 Most Important Hormones the anterior pituitary releases/secretes]]
 
-- [[thyroid-stimulating hormone (TSH)]]
+- [[thyroid-stimulating hormone]] (TSH)
 
-- [[adrenocorticotropic hormone (ACTH)]]
+- [[adrenocorticotropic hormone]] (ACTH)
 
-- [[follicle-stimulating hormone (FSH)]]
+- [[follicle-stimulating hormone]] (FSH)
 
-- [[luteinizing hormone (LH)]]
+- [[luteinizing hormone]] (LH)
 
-- [[prolactin (PRL)]]
+- [[prolactin]] (PRL)
 
-- [[growth hormone (GH)]]
+- [[growth hormone]] (GH)
 
-The [[anterior pituitary]] has [[Gonadotropins]].
+- The [[anterior pituitary]] has [[Gonadotropins]].
 
-Two [[Gonadotropins]] are: 
+- Two [[Gonadotropins]] are: 
 
--[[follicle-stimulating hormone (FSH)]] 
+  - [[follicle-stimulating hormone]] (FSH)]
 
-- [[luteinizing hormone (LH)]]
+  - [[luteinizing hormone]] (LH)
