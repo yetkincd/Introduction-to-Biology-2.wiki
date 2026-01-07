@@ -1,5 +1,5 @@
 - Place in body: Bottom of the [[cerebrum]]
 
-- Part of body it sends hormones to: [[Anterior Pituitary]]
+- Part of body it sends [[hormone]]s to: [[Anterior Pituitary]]
 
-- Type of Hormone Released: [[Peptide Hormone]]
+- Type of [[Hormone]] Released: [[Peptide Hormone]]
