@@ -1,75 +1,75 @@
-Released by Anterior Pituitary
+Released by [[Anterior Pituitary]]
 
-Type of Hormone: Peptide
+Type of Hormone: [[Peptide]]
 
 What it Targets: 
 
-Bone
+[[Bone]]
 
-Soft Tissue
+[[Soft Tissue]]
 
 Main Jobs/What it does:
 
 One of the most important things that controls body growth
 
-Helps control metabolism
+Helps control [[metabolism]]
 
 Main Jobs:
 
 In children and teens it causes: 
 
-Cell division 
+[[Cell division]] 
 
-protein synthesis
+[[protein synthesis]]
 
-Bone Growth
+[[Bone Growth]]
 
 Main Jobs:
 
 In adults it causes:
 
-Protein Synthesis
+[[Protein Synthesis]]
 
-Cell division
+[[Cell division]]
 
 Main Jobs:
 
-Controls important metabolic processes in mammals
+Controls important [[metabolic]] processes in [[mammals]]
 
-For Example
+For Example: 
 
-Turns Glycogen into glucose
+Turns [[Glycogen]] into [[glucose]]
 
-Turns fats into fatty acids
+Turns [[fats]] into [[fatty acids]]
 
-How this is helpful: Controls how much of these are in the blood
+How this is helpful: Controls how much of these are in the [[blood]]
 
 Main Jobs:
 
 Another Job
 
-Tells body cells to use more fatty acids and amino acid
+Tells body cells to use more [[fatty acids]] and [[amino acid]]
 
-Tells muscle cells to use less glucose
+Tells [[muscle cells]] to use less [[glucose]]
 
-This makes sure theres enough fatty acids and glucose for the brain
+This makes sure theres enough [[fatty acid]]s and [[glucose]] for the [[brain]]
 
 How it helps with growth:
 
-Attaches to target tissues
+Attaches to [[target tissues]]
 
-Mostly attaches to liver cells
+Mostly attaches to [[liver cells]]
 
 This causes the liver cells to release [insulin-like growth factor (IGF)](https://github.com/yetkincd/Introduction-to-Biology-2/wiki/insulin%E2%80%90like-growth-factor-(IGF))
 
-If children don’t have enough GH:
+If children don’t have enough [[Growth Hormone]] (GH):
 
-This makes them “pituitary dwarfs”
+This makes them “[[pituitary dwarfs]]”
 
-Pituitary Dwarfs are smaller then normal
+[[Pituitary Dwarfs]] are smaller then normal
 
-If children have too much GH:
+If children have too much [[Growth Hormone]] (GH):
 
-This makes them “pituitary giants”
+This makes them “[[pituitary giants]]”
 
 Very tall, sometimes taller then 2.4 m (8ft).
