@@ -1,7 +1,7 @@
-Released by [[Anterior Pituitary]]
+- Released by [[Anterior Pituitary]]
 
-Type of Hormone: [[Peptide]]
+- Type of Hormone: [[Peptide]]
 
-What it Targets: Pain pathways of the PNS
+- What it Targets: Pain pathways of the PNS
 
-Main Job: Make pain less
+- Main Job: Make pain less
