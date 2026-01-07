@@ -1,25 +1,25 @@
--Released by [[Anterior Pituitary]]
+- Released by [[Anterior Pituitary]]
 
--Type of Hormone: [[Peptide]]
+- Type of Hormone: [[Peptide]]
 
--What it Targets:
+- What it Targets:
 
--Males(Boys): [[Testes]]
+- Males: [[Testes]]
 
--Females(Girls): [[Ovaries]]
+- Females: [[Ovaries]]
 
-Is a [[Gonadotropin]]
+- Is a [[Gonadotropin]]
 
-Main Jobs:
+- Main Jobs:
 
-Girls:
+  - Females:
 
-Controls Egg Growth
+    - Controls Egg Growth
 
-Controls the release/secretion of female sex hormones
+    - Controls the release/secretion of female sex hormones
 
-Main Jobs: 
+- Main Jobs: 
 
-Boys:
+  - Males:
 
-Controls if [[sperm]] is made 
+    - Controls if [[sperm]] is made 
