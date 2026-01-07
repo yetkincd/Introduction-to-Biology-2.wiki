@@ -6,8 +6,8 @@
 
 - [[luteinizing hormone]] (LH)
 
-- [[prolactin]] (PRL)
+- [[prolactin (PRL)]]
 
-- [[growth hormone]] (GH)
+- [[growth hormone (GH)]]
 
 - [[Melanocyte-stimulating hormone]] (MSH)
