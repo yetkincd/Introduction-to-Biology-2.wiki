@@ -9,3 +9,5 @@
 - [[prolactin]] (PRL)
 
 - [[growth hormone]] (GH)
+
+- [[Melanocyte-stimulating hormone]] (MSH)
