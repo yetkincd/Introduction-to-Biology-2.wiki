@@ -25,3 +25,11 @@
 - [[prolactin (PRL)]]
 
 - [[growth hormone (GH)]]
+
+The [[anterior pituitary]] has [[Gonadotropins]].
+
+Two Gonadotropins are: 
+
+-[[follicle-stimulating hormone (FSH)]] 
+
+- [[luteinizing hormone (LH)]]
