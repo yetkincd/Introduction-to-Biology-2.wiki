@@ -2,6 +2,6 @@
 
 - Two Gonadotropins are: 
 
-  - [FSH]
+  - [FSH](https://github.com/yetkincd/Introduction-to-Biology-2/wiki/follicle-stimulating-hormone)
 
   - [LH]
