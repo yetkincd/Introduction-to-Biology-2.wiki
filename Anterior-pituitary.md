@@ -30,6 +30,6 @@
 
 - Two [[Gonadotropins]] are: 
 
-  - [[follicle-stimulating hormone]] (FSH)]
+  - [[follicle-stimulating hormone]] (FSH)
 
   - [[luteinizing hormone]] (LH)
