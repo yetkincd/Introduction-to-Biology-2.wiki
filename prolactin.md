@@ -1,15 +1,15 @@
-Released by [[Anterior Pituitary]]
+- Released by [[Anterior Pituitary]]
 
-Type of Hormone: [[Peptide]]
+- Type of Hormone: [[Peptide]]
 
-What it Targets: [[Mammary Glands]]
+- What it Targets: [[Mammary Glands]]
 
-Main Jobs: 
+- Main Jobs: 
 
-Control breast growth and milk [[secretion]]/[[release]]
+  - Control breast growth and milk [[secretion]]/[[release]]
 
-During Late Pregnancy: Prepares to body to make milk
+  - During Late Pregnancy: Prepares to body to make milk
 
-After Birth: Controls milk creation
+  - After Birth: Controls milk creation
 
-When the baby tries to drink milk from the body, this tells it to release more PRL.
+  - When the baby tries to drink milk from the body, this tells it to release more PRL.
