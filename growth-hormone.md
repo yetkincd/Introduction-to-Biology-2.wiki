@@ -2,72 +2,68 @@
 
 - Type of [[Hormone]]: [[Peptide]]
 
-- What it Targets: 
+#### What it Targets: 
 
   - [[Bone]]
 
   - [[Soft Tissue]]
 
-- Main Jobs/What it does:
+#### Main Jobs/What it does:
 
-  - **One of the most important things that controls body growth
+- **One of the most important things that controls body growth
 
-  - **Helps control [[metabolism]]
+- **Helps control [[metabolism]]
 
-Main Jobs:
+- In children and teens it causes: 
 
-In children and teens it causes: 
+  - [[Cell division]] 
 
--[[Cell division]] 
+  - [[protein synthesis]]
 
--[[protein synthesis]]
+  - [[Bone Growth]]
 
--[[Bone Growth]]
+- In adults it causes:
 
-Main Jobs:
+  - [[Protein Synthesis]]
 
-In adults it causes:
+  - [[Cell division]]
 
--[[Protein Synthesis]]
+- **Controls important [[metabolic]] processes in [[mammals]]
 
--[[Cell division]]
+  - For Example: 
 
-Main Jobs:
+    - Turns [[Glycogen]] into [[glucose]]
 
-**Controls important [[metabolic]] processes in [[mammals]]
+    - Turns [[fats]] into [[fatty acids]]
 
-For Example: 
+  - How this is helpful: Controls how much of these are in the [[blood]]
 
--Turns [[Glycogen]] into [[glucose]]
+- Main Jobs (another job): 
 
--Turns [[fats]] into [[fatty acids]]
+  - Tells body cells to use more [[fatty acids]] and [[amino acid]]
 
-How this is helpful: Controls how much of these are in the [[blood]]
+  - Tells [[muscle cells]] to use less [[glucose]]
 
-Main Jobs (another job): 
+  - This makes sure theres enough [[fatty acid]]s and [[glucose]] for the [[brain]]
 
--Tells body cells to use more [[fatty acids]] and [[amino acid]]
+#### How it helps with growth:
 
--Tells [[muscle cells]] to use less [[glucose]]
+- Attaches to [[target tissues]]
 
--This makes sure theres enough [[fatty acid]]s and [[glucose]] for the [[brain]]
+  - Mostly attaches to [[liver cells]]
 
-How it helps with growth:
+    - **This causes the liver cells to release [insulin-like growth factor (IGF)](https://github.com/yetkincd/Introduction-to-Biology-2/wiki/insulin%E2%80%90like-growth-factor-(IGF))
 
--Attaches to [[target tissues]]
+#### Too Much or too little growth hormone
 
--Mostly attaches to [[liver cells]]
+- If children don’t have enough [[Growth Hormone]] (GH):
 
-**This causes the liver cells to release [insulin-like growth factor (IGF)](https://github.com/yetkincd/Introduction-to-Biology-2/wiki/insulin%E2%80%90like-growth-factor-(IGF))
+  - This makes them “[[pituitary dwarfs]]”
 
-If children don’t have enough [[Growth Hormone]] (GH):
+  - **[[Pituitary Dwarfs]] are smaller then normal
 
--This makes them “[[pituitary dwarfs]]”
+- If children have too much [[Growth Hormone]] (GH):
 
-**[[Pituitary Dwarfs]] are smaller then normal
+  - **This makes them “[[pituitary giants]]”
 
--If children have too much [[Growth Hormone]] (GH):
-
-**This makes them “[[pituitary giants]]”
-
--Very tall, sometimes taller then 2.4 m (8ft).
+  - Very tall, sometimes taller then 2.4 m (8ft).
