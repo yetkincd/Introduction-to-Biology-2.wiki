@@ -1,11 +1,11 @@
--[[thyroid-stimulating hormone]] (TSH)
+- [[thyroid-stimulating hormone]] (TSH)
 
--[[adrenocorticotropic hormone]] (ACTH)
+- [[adrenocorticotropic hormone]] (ACTH)
 
--[[follicle-stimulating hormone]] (FSH)
+- [[follicle-stimulating hormone]] (FSH)
 
--[[luteinizing hormone]] (LH)
+- [[luteinizing hormone]] (LH)
 
--[[prolactin]] (PRL)
+- [[prolactin]] (PRL)
 
--[[growth hormone]] (GH)
+- [[growth hormone]] (GH)
