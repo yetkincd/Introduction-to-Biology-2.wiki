@@ -38,9 +38,9 @@ Main Jobs:
 
 For Example: 
 
-Turns [[Glycogen]] into [[glucose]]
+-Turns [[Glycogen]] into [[glucose]]
 
-Turns [[fats]] into [[fatty acids]]
+-Turns [[fats]] into [[fatty acids]]
 
 How this is helpful: Controls how much of these are in the [[blood]]
 
