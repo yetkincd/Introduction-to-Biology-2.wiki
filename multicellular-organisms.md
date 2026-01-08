@@ -1,1 +1,1 @@
-[[organisms]] that have more than one [[cell]]
+[[organism]]s that have more than one [[cell]]
