@@ -1,2 +1,1 @@
-The adrenal cortex helps to keep fuel levels of the four hormone systems to work (do it's job) in [[homeostasis]] (maintain balance)
-
+The [[adrenal cortex]] helps to [[secrete]] or release four [[hormone]] systems that help with making sure that the body's fuel level has [[homeostasis]] or maintains balance
