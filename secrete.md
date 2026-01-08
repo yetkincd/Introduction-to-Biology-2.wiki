@@ -1,1 +1,1 @@
-means to [[release]] 
+means to release
