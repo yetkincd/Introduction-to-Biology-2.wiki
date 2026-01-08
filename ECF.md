@@ -2,6 +2,6 @@
 
 -Part of the [[internal environment]]
 
--Is part of the [[multicellular organism]]s
+-Is part of the [[multicellular]] organisms 
 
 -Means outside of the [[cell]]
