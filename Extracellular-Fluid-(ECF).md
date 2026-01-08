@@ -1,4 +1,4 @@
--The [[ECF]] is known as the [[Extracellular Fluid]]
+-The [[Extracellular fluid (ECF)]] is known as the [[Extracellular Fluid]]
 
 -Part of the [[internal environment]]
 
@@ -6,7 +6,7 @@
 
 -Means outside of the [[cell]]
 
-The ECF separates the ICF from the [[External Environment]]
+The [[Extracellular fluid (ECF)]] separates the [[Intracellular fluid (ICF)]] from the [[External Environment]]
 
 -[[Cells]] have to go through the [[ECF]] or the [[extracellular fluid]] 
 if they want to send things in and out of themselves as in the [[cells] themselves 
