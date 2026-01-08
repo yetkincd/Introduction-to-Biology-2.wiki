@@ -4,7 +4,7 @@
 
 Two examples of external factors:
 
-Hyperthermia and Hypothermia
+[[Hyperthermia]] and [[Hypothermia]]
 
 -[[Hyperthermia]]: there are external factors that make the body of an organism too hot
 
