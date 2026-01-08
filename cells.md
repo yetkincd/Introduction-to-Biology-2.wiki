@@ -1,0 +1,1 @@
+[[Cells]] are the basic unit of life that is needed for organisms to be able to grow and reproduce for survival 
