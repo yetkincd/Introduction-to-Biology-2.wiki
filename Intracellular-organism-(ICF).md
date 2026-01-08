@@ -1,0 +1,1 @@
+The [[Intracellular organism (ICF)]] is part of the external environment but it's located on the inside part of the cell
