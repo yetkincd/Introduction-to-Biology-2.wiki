@@ -10,6 +10,6 @@ The [[intracellular fluid (ICF)]] is the fluid that is found inside of a [[cell]
 
 [[Single cellular organisms]] can't do [[homeostasis]] and therefore can't provide this [[function]] for themselves
 
-The ECF is part of the internal environment but it's located on the outside part of the cell
+The [Extracellular organism (ECF)]] is part of the [[internal environment]] but it's located on the outside part of the cell
 
-The ICF is part of the external environment but it's located on the inside part of the cell
+The [[Intracellular organism (ICF)]] is part of the [[external environment]] but it's located on the inside part of the cell
