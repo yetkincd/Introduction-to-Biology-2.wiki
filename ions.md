@@ -2,6 +2,7 @@
 
 Another way to describe [[ions]] in a more specific/chemistry type way:
 
-[[Ions]] gain or lose electrons, allowing them to have a positive (cation) or negative (anion) for its electrical charge
+[[Ions]] have a positive (cation) or a negative (anion) electrical charge,
+which allows them to gain or lose electrons depending on their charge
 
 **They are atoms or molecules**
