@@ -1,0 +1,1 @@
+An [[external factor]] is something that affects an organism through the [[external environment]] 
