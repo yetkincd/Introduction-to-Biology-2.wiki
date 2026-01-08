@@ -1,1 +1,1 @@
-a type of [[hormone]] 
+a type of [[hormone]]
