@@ -1,0 +1,1 @@
+when water can pass through something
