@@ -1,0 +1,1 @@
+particles don't have a charge (neither positive or negative) 
