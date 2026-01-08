@@ -6,6 +6,6 @@ The [[intracellular fluid (ICF)]] is the fluid that is found inside of a [[cell]
 
 [[multicellular organisms]] can do homeostasis (provides the function for a multicellular organism)
 
-**[[multicellular organisms]] have [[tissues]], [[organs]], and [[organ systems]] which later turns into an [[organism]]**
+[[multicellular organisms]] have [[tissues]], [[organs]], and [[organ systems]] which later turns into an [[organism]]
 
-**[[Single cellular organisms]] can't do [[homeostasis]] and therefore can't provide this [[function]] for themselves**
+[[Single cellular organisms]] can't do [[homeostasis]] and therefore can't provide this [[function]] for themselves
